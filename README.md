@@ -3,9 +3,9 @@
 > A lightweight, file-backed command-line application for managing the
 > catalogue, members and borrowing records of a small university library.
 
-**Module:** B100 — Introduction to Computer Programming with Python
-**Institution:** Gisma University of Applied Sciences, School of Computer Science
-**Language:** Python 3.8+
+**Module:** B100 — Introduction to Computer Programming with Python  
+**Institution:** Gisma University of Applied Sciences, School of Computer Science  
+**Language:** Python 3.8+  
 **Dependencies:** None (standard library only)
 
 ---
@@ -95,6 +95,9 @@ library_system/
 ├── utils.py                      # Input validation, date helpers, ID generation
 ├── main.py                       # Menu-driven CLI (entry point)
 │
+├── tests/                        # Automated smoke tests
+│   └── test_smoke.py            #   Integration tests for all key workflows
+│
 ├── report/                       # LaTeX source + compiled PDF for submission
 │   ├── main.tex
 │   └── main.pdf
@@ -112,6 +115,7 @@ library_system/
 | `file_handler.py` | ~100 | All CSV read/write/append operations in one place, with consistent exception handling. |
 | `utils.py` | ~210 | Reusable helpers: input validation, date parsing, ID generation, table printing. |
 | `main.py` | ~230 | The user-facing menu. The only file the user runs. |
+| `tests/test_smoke.py` | ~150 | Automated integration tests covering all key workflows. |
 
 ### Class summary
 
@@ -132,7 +136,7 @@ standard library. You need Python 3.8 or newer.
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/library_system.git
+git clone https://github.com/[your-username]/library_system.git
 cd library_system
 ```
 
@@ -156,6 +160,14 @@ pycodestyle --max-line-length 79 *.py
 # Expected output: no errors
 ```
 
+### Step 4 — (Optional) Run automated tests
+
+```bash
+python -m pytest tests/ -v
+# or if pytest is not installed:
+python tests/test_smoke.py
+```
+
 ---
 
 ## ▶️ How to Run
@@ -170,7 +182,7 @@ You will see a welcome message showing how many books, members and
 records were loaded, followed by the main menu. Use the numbers in
 the menu to navigate.
 
-The program saves all changes back to the CSV files in `data/` when
+**Data persistence:** The program saves all changes back to the CSV files in `data/` when
 you choose option **0 (Save & exit)**. If you exit any other way
 (e.g. close the terminal), changes since the last save will be lost.
 
@@ -391,7 +403,13 @@ and manual menu-driven testing.
 ### Automated smoke test
 
 A self-contained smoke test exercises every key code path without
-user interaction. It:
+user interaction. Run it with:
+
+```bash
+python tests/test_smoke.py
+```
+
+It:
 
 1. Creates a temporary data directory
 2. Instantiates a fresh `Library`
@@ -431,7 +449,7 @@ from the B100 assessment brief:
 | 3 | Use of loops and conditional statements | ✅ | Main menu loop in `main.py`; conditionals in every entity method |
 | 4 | File input/output operations | ✅ | `file_handler.py` reads/writes three CSV files |
 | 5 | At least one example of proper exception handling | ✅ | `try/except` in `file_handler.py`; `ValueError` in models & controller; top-level safety net in `main.py` |
-| 6 | Modules and packages (multiple Python files) | ✅ | Five modules: `models.py`, `library.py`, `file_handler.py`, `utils.py`, `main.py` |
+| 6 | Modules and packages (multiple Python files) | ✅ | Six modules: `models.py`, `library.py`, `file_handler.py`, `utils.py`, `main.py`, `tests/test_smoke.py` |
 | 7 | PEP 8 compliance + comments + docstrings | ✅ | `pycodestyle --max-line-length 79 *.py` reports no violations; every class and method has a docstring |
 
 ### Deliverables checklist
@@ -441,6 +459,7 @@ from the B100 assessment brief:
 | 1 | Python program with core functionalities | ✅ |
 | 2 | GitHub repository with documentation | ✅ (this README) |
 | 3 | Written report (LaTeX PDF) | ✅ (`report/main.pdf`) |
+| 4 | Automated test suite | ✅ (`tests/test_smoke.py`) |
 | — | Python source files (`.py`) | ✅ |
 | — | Sample data files | ✅ (`data/*.csv`) |
 | — | `README.md` with title, install/run, example, features, file list | ✅ (this file) |
@@ -467,10 +486,8 @@ from the B100 assessment brief:
 
 ---
 
-**Project by:** _Student Name_  
-**Student ID:** _XXXXXXXX_  
 **Module:** B100 Introduction to Computer Programming with Python  
 **Institution:** Gisma University of Applied Sciences  
+**Author:** [Your Name]  
+**Student ID:** [Your ID]  
 **Date:** June 2025
-#   L i b r a r y _ M a n a g e m e n t _ S y s t e m  
- 
