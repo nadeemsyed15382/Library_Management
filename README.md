@@ -472,3 +472,5 @@ from the B100 assessment brief:
 **Module:** B100 Introduction to Computer Programming with Python  
 **Institution:** Gisma University of Applied Sciences  
 **Date:** June 2025
+#   L i b r a r y _ M a n a g e m e n t _ S y s t e m  
+ 
