@@ -1,0 +1,13 @@
+book_id,title,author,isbn,genre,total_copies,available_copies
+B001,Pride and Prejudice,Jane Austen,9780141439518,Classic Fiction,2,1
+B002,Frankenstein,Mary Shelley,9780486282114,Gothic Fiction,1,0
+B003,Moby-Dick,Herman Melville,9780142437247,Classic Fiction,3,3
+B004,Sherlock Holmes: The Complete Novels and Stories,Arthur Conan Doyle,9780553212419,Detective Fiction,2,2
+B005,Alice's Adventures in Wonderland,Lewis Carroll,9780141439761,Fantasy Fiction,1,0
+B006,Dracula,Bram Stoker,9780141439846,Gothic Fiction,2,2
+B007,The Picture of Dorian Gray,Oscar Wilde,9780141439570,Philosophical Fiction,1,1
+B008,A Tale of Two Cities,Charles Dickens,9780141439600,Historical Fiction,2,2
+B009,The Pragmatic Programmer,Andy Hunt and David Thomas,9780135957059,Software Engineering,3,3
+B010,Clean Code,Robert C. Martin,9780132350884,Software Engineering,2,2
+B011,Python Crash Course,Eric Matthes,9781593279288,Programming,4,4
+B012,Design Patterns,Erich Gamma et al.,9780201633610,Software Engineering,1,1

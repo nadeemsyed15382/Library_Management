@@ -1,0 +1,6 @@
+user_id,name,email,phone,borrowed_books
+U001,Alice Johnson,alice.johnson@example.com,+49 30 12345678,B001;B002
+U002,Bob Smith,bob.smith@example.com,+49 30 87654321,
+U003,Clara Oswald,clara.oz@example.com,+49 30 11223344,B005
+U004,David Miller,david.miller@example.com,+49 30 44556677,
+U005,Eva Schmidt,eva.schmidt@example.com,+49 30 99887766,
