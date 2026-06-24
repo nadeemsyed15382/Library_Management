@@ -488,6 +488,5 @@ from the B100 assessment brief:
 
 **Module:** B100 Introduction to Computer Programming with Python  
 **Institution:** Gisma University of Applied Sciences  
-**Author:** [Your Name]  
-**Student ID:** [Your ID]  
-**Date:** June 2025
+**Author:** NADEEM SYED
+
